@@ -20,3 +20,5 @@ Last updated: 2026-11-14
 - Keep failure receipts. Separate core, packaged Extension Host, native dialogs,
   physical/remote platform and Marketplace acceptance. Retire temporary CI.
 - Run focused syntax/core checks and git diff --check; update owning evidence.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
